@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Secret Post Office</title>
+		<description>Festival Postal Network</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>About</title>
+				
+				
+					<description>&lt;h3 id=&quot;the-secret-post-office-was-created-in-2011-by-a-group-of-friends-who-wanted-to-bring-the-forgotten-joy-of-sending-and-receiving-handwritten-mail-to-music-festivals-the-affection-for-our-little-red-shed-and-the-popularity-of-our-performing-posties-has-been-astounding&quot;&gt;The Secret Post Office was created in 2011 by a group of friends who wanted to bring the forgotten joy of sending and receiving handwritten mail to music festivals. The affection for our little red shed and the popularity of our performing posties has been astounding.&lt;/h3&gt;
+</description>
+				
+				<pubDate>Sun, 01 Jan 2017 00:00:00 +0000</pubDate>
+				<link>http://localhost:4000/about-spo</link>
+				<guid isPermaLink="true">http://localhost:4000/about-spo</guid>
+			</item>
+		
+			<item>
+				<title>How does it work?</title>
+				
+				
+					<description>&lt;h3 id=&quot;the-post-office-opens-daily-from-9--5pm-providing-a-festival-adaptation-of-the-authentic-village-post-office-it-is-a-small-red-shed-with-benches-and-tables-for-visitors-to-draw-postcards-write-letters-look-for-lost-mail-and-catch-up-on-gossip-with-the-posties&quot;&gt;The post office opens daily from 9 – 5pm providing a festival adaptation of the authentic village post office. It is a small red shed with benches and tables for visitors to draw postcards, write letters, look for lost mail and catch up on gossip with the posties.&lt;/h3&gt;
+</description>
+				
+				<pubDate>Mon, 10 Oct 2016 00:00:00 +0100</pubDate>
+				<link>http://localhost:4000/how-spo</link>
+				<guid isPermaLink="true">http://localhost:4000/how-spo</guid>
+			</item>
+		
+			<item>
+				<title>Where you&apos;ve seen us</title>
+				
+				
+					<description>&lt;ul&gt;
+  &lt;li&gt;Bludfest&lt;/li&gt;
+  &lt;li&gt;End of The Road&lt;/li&gt;
+  &lt;li&gt;Green Man&lt;/li&gt;
+  &lt;li&gt;Mermaid Chunky Shows&lt;/li&gt;
+  &lt;li&gt;No Direction Home&lt;/li&gt;
+  &lt;li&gt;Nova&lt;/li&gt;
+  &lt;li&gt;Pete The Monkey&lt;/li&gt;
+  &lt;li&gt;Secret Garden Party&lt;/li&gt;
+  &lt;li&gt;Secret Cinema&lt;/li&gt;
+  &lt;li&gt;Shambala&lt;/li&gt;
+  &lt;li&gt;Wilderness&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+				
+				<pubDate>Fri, 09 Sep 2016 00:00:00 +0100</pubDate>
+				<link>http://localhost:4000/where</link>
+				<guid isPermaLink="true">http://localhost:4000/where</guid>
+			</item>
+		
+			<item>
+				<title>Get in Touch</title>
+				
+				
+					<description>&lt;h3 id=&quot;for-booking-information-download-our-pack-here&quot;&gt;For Booking information download our pack &lt;a href=&quot;https://drive.google.com/file/d/11Jc1G-mbiPMWEg34dOykrVnajaLKyuka/view?usp=sharing&quot;&gt;here&lt;/a&gt;&lt;/h3&gt;
+</description>
+				
+				<pubDate>Thu, 05 May 2016 00:00:00 +0100</pubDate>
+				<link>http://localhost:4000/contact</link>
+				<guid isPermaLink="true">http://localhost:4000/contact</guid>
+			</item>
+		
+	</channel>
+</rss>
